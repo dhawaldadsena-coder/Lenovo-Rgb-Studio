@@ -1,0 +1,85 @@
+C:\codex\Codex\bin\Debug\net6.0-windows\loq-rgb-helper.exe
+C:\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.exe
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.csproj.AssemblyReference.cache
+C:\codex\Codex\obj\Debug\net6.0-windows\MainWindow.baml
+C:\codex\Codex\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\codex\Codex\obj\Debug\net6.0-windows\App.g.cs
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6_Content.g.cs
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6_MarkupCompile.cache
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.g.resources
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.GeneratedMSBuildEditorConfig.editorconfig
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.AssemblyInfoInputs.cache
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.AssemblyInfo.cs
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.csproj.CoreCompileInputs.cache
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.dll
+C:\codex\Codex\obj\Debug\net6.0-windows\refint\LoqRgbStudio.Net6.dll
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.pdb
+C:\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.deps.json
+C:\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.runtimeconfig.json
+C:\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.dll
+C:\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.pdb
+C:\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.genruntimeconfig.cache
+C:\codex\Codex\obj\Debug\net6.0-windows\ref\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\Debug\net6.0-windows\loq-rgb-helper.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.deps.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.runtimeconfig.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\Debug\net6.0-windows\LoqRgbStudio.Net6.pdb
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.csproj.AssemblyReference.cache
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\MainWindow.baml
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\MainWindow.g.cs
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\App.g.cs
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6_Content.g.cs
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6_MarkupCompile.cache
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.g.resources
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.AssemblyInfoInputs.cache
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.AssemblyInfo.cs
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.csproj.CoreCompileInputs.cache
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\refint\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.pdb
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\LoqRgbStudio.Net6.genruntimeconfig.cache
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\obj\Debug\net6.0-windows\ref\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\VerifyEffectDropdown\loq-rgb-helper.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\VerifyEffectDropdown\LoqRgbStudio.Net6.deps.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\VerifyEffectDropdown\LoqRgbStudio.Net6.runtimeconfig.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\VerifyEffectDropdown\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\VerifyEffectDropdown\LoqRgbStudio.Net6.pdb
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\DropdownExecutable\loq-rgb-helper.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\DropdownExecutable\LoqRgbStudio.Net6.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\DropdownExecutable\LoqRgbStudio.Net6.deps.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\DropdownExecutable\LoqRgbStudio.Net6.runtimeconfig.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\DropdownExecutable\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\DropdownExecutable\LoqRgbStudio.Net6.pdb
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessFixExecutable\loq-rgb-helper.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessFixExecutable\LoqRgbStudio.Net6.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessFixExecutable\LoqRgbStudio.Net6.deps.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessFixExecutable\LoqRgbStudio.Net6.runtimeconfig.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessFixExecutable\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessFixExecutable\LoqRgbStudio.Net6.pdb
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessReliableExecutable\loq-rgb-helper.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessReliableExecutable\LoqRgbStudio.Net6.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessReliableExecutable\LoqRgbStudio.Net6.deps.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessReliableExecutable\LoqRgbStudio.Net6.runtimeconfig.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessReliableExecutable\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\BrightnessReliableExecutable\LoqRgbStudio.Net6.pdb
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\MoreColorsExecutable\loq-rgb-helper.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\MoreColorsExecutable\LoqRgbStudio.Net6.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\MoreColorsExecutable\LoqRgbStudio.Net6.deps.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\MoreColorsExecutable\LoqRgbStudio.Net6.runtimeconfig.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\MoreColorsExecutable\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\MoreColorsExecutable\LoqRgbStudio.Net6.pdb
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\CoolorsExecutable\loq-rgb-helper.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\CoolorsExecutable\LoqRgbStudio.Net6.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\CoolorsExecutable\LoqRgbStudio.Net6.deps.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\CoolorsExecutable\LoqRgbStudio.Net6.runtimeconfig.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\CoolorsExecutable\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\CoolorsExecutable\LoqRgbStudio.Net6.pdb
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\SoftLightColorsExecutable\loq-rgb-helper.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\SoftLightColorsExecutable\LoqRgbStudio.Net6.exe
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\SoftLightColorsExecutable\LoqRgbStudio.Net6.deps.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\SoftLightColorsExecutable\LoqRgbStudio.Net6.runtimeconfig.json
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\SoftLightColorsExecutable\LoqRgbStudio.Net6.dll
+C:\Users\Dhawal\Downloads\New folder\codex\Codex\bin\SoftLightColorsExecutable\LoqRgbStudio.Net6.pdb

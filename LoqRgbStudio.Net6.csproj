@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>LoqRgbStudio.Net6</RootNamespace>
+    <AssemblyName>LoqRgbStudio.Net6</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="LoqRgbStudio.Net6\**\*.cs" />
+    <Page Remove="LoqRgbStudio.Net6\**\*.xaml" />
+    <ApplicationDefinition Remove="LoqRgbStudio.Net6\App.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="loq-rgb-helper\target\release\loq-rgb-helper.exe">
+      <Link>loq-rgb-helper.exe</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+</Project>
